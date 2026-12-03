@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   build-and-publish:
+    environment: npm-release
     uses: newrelic/video-core-js/.github/workflows/npm-publish.yml@73cabf041902847805bb408e193a69cee3c35750 # master
     with:
       s3-path: 'media-agents/browser/dash'
