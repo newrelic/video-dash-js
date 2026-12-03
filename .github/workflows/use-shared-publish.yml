@@ -8,10 +8,10 @@ permissions:
   contents: write      # video-core-js creates the GitHub Release on behalf of this repo
   id-token: write      # npm Trusted Publishing + attestation OIDC
   attestations: write  # actions/attest-build-provenance
+  actions: write       # dispatch release-notes-docs-pr.yml after publish
 
 jobs:
   build-and-publish:
-    environment: npm-release
     uses: newrelic/video-core-js/.github/workflows/npm-publish.yml@73cabf041902847805bb408e193a69cee3c35750 # master
     with:
       s3-path: 'media-agents/browser/dash'
