@@ -1,7 +1,4 @@
-## 5.1.0 (2026-12-03)
-- **chore: fix critical handlebars vulnerability in lockfile**
-- **chore: release hardening - code owners, attestation etc**
-- **chore: bump actions/create-github-app-token (#82)**
+## [5.1.0](https://github.com/newrelic/video-dash-js/compare/v5.0.2...v5.1.0) (2026-12-03)
 - **feat: Google IMA DAI ad tracking for dash.js (VOD and live) (#72)**
 
 ## [5.0.2](https://github.com/newrelic/video-dash-js/compare/v5.0.1...v5.0.2) (2026-10-30)
